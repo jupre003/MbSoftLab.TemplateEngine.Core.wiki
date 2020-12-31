@@ -1,3 +1,6 @@
+#Available Implementations
+... Work in Progress....
+
 ## Methods 
 |Methodname                                                            |Description                                                     |
 |------------------------------------------------------------------------|-----------------------------------------------------------------|
@@ -10,5 +13,18 @@
 |`TemplateEngine<T>()`                                               |Constructor         |
 |`TemplateEngine<T>(T templateDataModel, string stringTemplate)`     |Constructor         |
 |`TemplateEngine<T>(T templateDataModel)`                            |Constructor         |
+
+---
+
+## Propertys 
+
+|Propertyname                            |Datatype          |Description                                                           |
+|----------------------------------------|------------------|-------------------------------------------------------------------------|
+|`OpeningDelimiter`                    |String            |Set the beginning delimiter for propertyreplacement                     |
+|`CloseingDelimiter`                   |String            |Set the ending delimiter for propertyreplacement                       |
+|`TemplateDataModel`                      |Generic / object  |Modell with Properys for Dataholding                                     |
+|`TemplateString`                      |string            |Templatestring                                                     |
+|`NullStringValue`                     |string            |String for NULL-Values                                              |
+|`CultureInfo`                     |CultureInfo           |Culture for Double and DateTime values                                   |
 
 ---
