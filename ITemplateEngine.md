@@ -5,7 +5,7 @@
 ### TemplateEngine 
 High performance for simple Replacements 
 
-See [TemplateEngine](RazorTemplateEngine) for more details
+See [TemplateEngine](TemplateEngine) for more details
 ```csharp
  ITemplateEngine templateEngine=new TemplateEngine();
 ```
@@ -22,7 +22,7 @@ See [TemplateEngine](RazorTemplateEngine) for more details
 ### RazorTemplateEngine
 High flexibility with RazorLanguage support 
 
-See [RazorTemplateEngine](RazorTemplateEngine.md) for more details
+See [RazorTemplateEngine](RazorTemplateEngine) for more details
 
 ```csharp
  ITemplateEngine templateEngine=new RazorTemplateEngine();
