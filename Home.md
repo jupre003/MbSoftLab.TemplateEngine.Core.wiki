@@ -3,8 +3,7 @@
 The `TemplateEngine` replaces values from properties of C# classes in template strings.
 The C# class with the data holding properties is called the TemplateDataModel class. 
 The string with the placeholders is called a string template or template string.
-Since Version 1.0.8 the Razor language is suporrted by `RazorTemplateEngine`. 
- 
+
 
 You can bind the value from your C-property to your string template by using `${YourPropertyName}`. 
 You can set a custom delimiters. Use the `OpeningDelimiter` and `CloseingDelimiter` properties to handle this.
@@ -13,6 +12,9 @@ Also you can access parameterless public methods of TemplateDataModell classes b
 
 
 The default is `${` for the start delimiter and `}` for the end delimiter.
+
+> Since Version 1.0.8 the Razor language is suporrted by `RazorTemplateEngine`. 
+ 
 
 ## 'TemplateEngine' Example
 ```csharp
