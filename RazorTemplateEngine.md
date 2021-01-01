@@ -1,4 +1,46 @@
- ## Datatype compatibility
+**Programm.cs**
+```csharp
+  Person person = new Person
+  {
+      FirstName = "Jo",
+      Emails = new List<string>(){"Jo@doe.de","Jo2@do.de","Jo@do.com"}
+  };
+  
+  ITemplateEngine<Person> templateEngine = new RazorTemplateEngine<Person>();
+  templateEngine.LoadTemplateFromFile<Person>("PersonEmailTemplate.cshtml");
+  string templateFileContent = templateEngine.CreateStringFromTemplate(person);
+  Console.WriteLine();
+  Console.WriteLine(templateFileContent);
+  
+  var htmlFileName = Path.Combine(Path.GetTempPath(), "temp.html");
+  File.WriteAllText(htmlFileName, templateFileContent);
+```
+
+
+**Person.cs**
+```csharp
+public class Person : TemplateDataModel<Person>
+{
+public string FirstName { get; set; }
+public string Email { get; set; }
+}
+```
+
+
+**PersonEmailTemplate.cshtml**
+```html
+@inherits TemplateEngineVisualStudioCodeExample.Person
+
+<p>Hallo @Model.FirstName. This is are your Emails:</p>
+@foreach (var email in @Model.Emails)
+{
+    <p>email</p>
+}
+```
+
+--- 
+
+## Datatype compatibility
  
 - ✔ String
 - ✔ Byte
