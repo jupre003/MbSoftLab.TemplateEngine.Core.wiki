@@ -52,6 +52,8 @@ Console.WriteLine(templateFileContent);
 var htmlFileName = Path.Combine(Path.GetTempPath(), "temp.html");
 File.WriteAllText(htmlFileName, templateFileContent);
 ```
+
+
 Person.cs
 ```csharp
 public class Person : TemplateDataModel<Person>
@@ -60,6 +62,7 @@ public string FirstName { get; set; }
 public string Email { get; set; }
 }
 ```
+
 
 PersonEmailTemplate.cshtml
 ```html
