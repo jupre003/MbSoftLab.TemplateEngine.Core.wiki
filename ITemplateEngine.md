@@ -5,7 +5,7 @@
 ### TemplateEngine 
 High performance for simple Replacements 
 
-See [TemplateEngine](RazorTemplateEngine.md) for more details
+See [TemplateEngine](RazorTemplateEngine) for more details
 ```csharp
  ITemplateEngine templateEngine=new TemplateEngine();
 ```
