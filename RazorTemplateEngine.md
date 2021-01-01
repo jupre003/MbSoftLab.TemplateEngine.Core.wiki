@@ -1,4 +1,7 @@
-**Programm.cs**
+## Examples for using RazorTemplateEngine implementation
+
+### Loading Template from File
+_**Programm.cs**_
 ```csharp
   Person person = new Person
   {
@@ -17,7 +20,7 @@
 ```
 
 
-**Person.cs**
+_**Person.cs**_
 ```csharp
 public class Person : TemplateDataModel<Person>
 {
@@ -27,7 +30,7 @@ public string Email { get; set; }
 ```
 
 
-**PersonEmailTemplate.cshtml**
+_**PersonEmailTemplate.cshtml**_
 ```html
 @inherits TemplateEngineVisualStudioCodeExample.Person
 
