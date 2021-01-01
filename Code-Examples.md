@@ -1,4 +1,4 @@
-
+## Examples for using TemplateEngine implementation
 ### **Load the template and fill with data from modell**
 ```csharp
 // Create a modell class for data
@@ -88,3 +88,6 @@ Console.Write(outputString); // Output: <MyTag>ProjectName</MyTag>
  Console.WriteLine(templateEngine.CreateStringFromTemplate());
 
 ```
+
+
+## Examples for using RazorTemplateEngine implementation
