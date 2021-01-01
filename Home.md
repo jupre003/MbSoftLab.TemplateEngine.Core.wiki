@@ -33,8 +33,22 @@ Console.Write(outputString); // Output: <MyTag>Jo, Doe</MyTag>
 ---
 
 ## 'RazorTemplateEngine' Example
+Programm.cs
 ```csharp
-  ... Work in progress ...
+             Person person = new Person
+             {
+                 FirstName = "Jo",
+                 LastName="Doe"
+             };
+            
+            ITemplateEngine<Person> templateEngine = new RazorTemplateEngine<Person>();
+            templateEngine.LoadTemplateFromFile<Person>("TestModel.cshtml");
+            string templateFileContent = templateEngine.CreateStringFromTemplate(testModel);
+            Console.WriteLine();
+            Console.WriteLine(templateFileContent);
+
+            var htmlFileName = Path.Combine(Path.GetTempPath(), "temp.html");
+            File.WriteAllText(htmlFileName, templateFileContent);
 ```
 
 ---
