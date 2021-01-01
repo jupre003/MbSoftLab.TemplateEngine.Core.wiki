@@ -37,28 +37,31 @@ Console.Write(outputString); // Output: <MyTag>Jo, Doe</MyTag>
 ## 'RazorTemplateEngine' Example
 Programm.cs
 ```csharp
-             Person person = new Person: TemplateDataModel<Person>
-             {
-                 FirstName = "Jo",
-                 LastName="Doe"
-             };
-            
-            ITemplateEngine<Person> templateEngine = new RazorTemplateEngine<Person>();
-            templateEngine.LoadTemplateFromFile<Person>("TestModel.cshtml");
-            string templateFileContent = templateEngine.CreateStringFromTemplate(testModel);
-            Console.WriteLine();
-            Console.WriteLine(templateFileContent);
+public class Person : TemplateDataModel<Person>
+{
+public string FirstName { get; set; }
+public string LastName { get; set; }
+}
 
-            var htmlFileName = Path.Combine(Path.GetTempPath(), "temp.html");
-            File.WriteAllText(htmlFileName, templateFileContent);
+ Person person = new Person
+ {
+     FirstName = "Jo",
+     LastName="Doe"
+ };
+
+ITemplateEngine<Person> templateEngine = new RazorTemplateEngine<Person>();
+templateEngine.LoadTemplateFromFile<Person>("TestModel.cshtml");
+string templateFileContent = templateEngine.CreateStringFromTemplate(testModel);
+Console.WriteLine();
+Console.WriteLine(templateFileContent);
+
+var htmlFileName = Path.Combine(Path.GetTempPath(), "temp.html");
+File.WriteAllText(htmlFileName, templateFileContent);
 ```
 
 ---
 
-
-
 ## Install Package
-
 **NuGet Package:** 
 https://www.nuget.org/packages/MbSoftLab.TemplateEngine.Core/
 
