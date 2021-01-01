@@ -37,16 +37,10 @@ Console.Write(outputString); // Output: <MyTag>Jo, Doe</MyTag>
 ## 'RazorTemplateEngine' Example
 Programm.cs
 ```csharp
-public class Person : TemplateDataModel<Person>
-{
-public string FirstName { get; set; }
-public string LastName { get; set; }
-}
-
  Person person = new Person
  {
      FirstName = "Jo",
-     LastName="Doe"
+     Email="Jo@doe.de"
  };
 
 ITemplateEngine<Person> templateEngine = new RazorTemplateEngine<Person>();
@@ -57,6 +51,19 @@ Console.WriteLine(templateFileContent);
 
 var htmlFileName = Path.Combine(Path.GetTempPath(), "temp.html");
 File.WriteAllText(htmlFileName, templateFileContent);
+```
+Person.cs
+```csharp
+public class Person : TemplateDataModel<Person>
+{
+public string FirstName { get; set; }
+public string Email { get; set; }
+}
+```
+
+PersonEmailTemplate.cshtml
+```html
+ <p>Hallo @Model.FirstName. This is your Email: @Model.Email</p>
 ```
 
 ---
