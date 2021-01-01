@@ -3,7 +3,7 @@
 ## Available Implementations
 
 ### TemplateEngine 
-High performance for simple Replacements 
+High performance for simple replacements 
 
 See [TemplateEngine](TemplateEngine) for more details
 ```csharp
