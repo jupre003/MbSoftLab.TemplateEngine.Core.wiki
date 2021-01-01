@@ -1,6 +1,6 @@
 ##
 
-## Available Implementations
+## Available implementations
 
 ### TemplateEngine 
 High performance for simple replacements 
