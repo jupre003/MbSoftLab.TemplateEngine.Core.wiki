@@ -44,7 +44,7 @@ Console.Write(outputString); // Output: <MyTag>Jo, Doe</MyTag>
  };
 
 ITemplateEngine<Person> templateEngine = new RazorTemplateEngine<Person>();
-templateEngine.LoadTemplateFromFile<Person>("TestModel.cshtml");
+templateEngine.LoadTemplateFromFile<Person>("PersonEmailTemplate.cshtml");
 string templateFileContent = templateEngine.CreateStringFromTemplate(testModel);
 Console.WriteLine();
 Console.WriteLine(templateFileContent);
