@@ -15,7 +15,11 @@ The 'TemplateDataModel<T>' acts as a baseclass of TemplateDataModels for RazorTe
 ---
 
 ## Example implementation of a Model 
+
+*Person.cs*
 ```csharp
+namespace MbSoftLab.TemplateEngine.Core.Demo
+{
     public class Person : TemplateDataModel<Person>
     {
         public string FirstName { get; set; }
@@ -24,4 +28,11 @@ The 'TemplateDataModel<T>' acts as a baseclass of TemplateDataModels for RazorTe
         public Address Address { get; set; }
         public List<Order> Orders { get; set; }
     }
+}
+```
+
+*Person.cshtml*
+```html
+@inherits MbSoftLab.TemplateEngine.Core.Demo.Person
+<h1>Hello @Model.FirstName</h1> 
 ```
