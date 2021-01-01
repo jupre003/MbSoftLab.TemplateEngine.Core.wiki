@@ -35,7 +35,7 @@ Console.Write(outputString); // Output: <MyTag>Jo, Doe</MyTag>
 ---
 
 ## 'RazorTemplateEngine' Example
-Programm.cs
+**Programm.cs**
 ```csharp
  Person person = new Person
  {
@@ -54,7 +54,7 @@ File.WriteAllText(htmlFileName, templateFileContent);
 ```
 
 
-Person.cs
+**Person.cs**
 ```csharp
 public class Person : TemplateDataModel<Person>
 {
@@ -64,7 +64,7 @@ public string Email { get; set; }
 ```
 
 
-PersonEmailTemplate.cshtml
+**PersonEmailTemplate.cshtml**
 ```html
  <p>Hallo @Model.FirstName. This is your Email: @Model.Email</p>
 ```
