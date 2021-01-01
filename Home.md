@@ -37,20 +37,20 @@ Console.Write(outputString); // Output: <MyTag>Jo, Doe</MyTag>
 ## 'RazorTemplateEngine' Example
 **Programm.cs**
 ```csharp
- Person person = new Person
- {
-     FirstName = "Jo",
-     Email="Jo@doe.de"
- };
-
-ITemplateEngine<Person> templateEngine = new RazorTemplateEngine<Person>();
-templateEngine.LoadTemplateFromFile<Person>("PersonEmailTemplate.cshtml");
-string templateFileContent = templateEngine.CreateStringFromTemplate(testModel);
-Console.WriteLine();
-Console.WriteLine(templateFileContent);
-
-var htmlFileName = Path.Combine(Path.GetTempPath(), "temp.html");
-File.WriteAllText(htmlFileName, templateFileContent);
+  Person person = new Person
+  {
+      FirstName = "Jo",
+      Emails = new List<string>(){"Jo@doe.de","Jo2@do.de","Jo@do.com"}
+  };
+  
+  ITemplateEngine<Person> templateEngine = new RazorTemplateEngine<Person>();
+  templateEngine.LoadTemplateFromFile<Person>("PersonEmailTemplate.cshtml");
+  string templateFileContent = templateEngine.CreateStringFromTemplate(person);
+  Console.WriteLine();
+  Console.WriteLine(templateFileContent);
+  
+  var htmlFileName = Path.Combine(Path.GetTempPath(), "temp.html");
+  File.WriteAllText(htmlFileName, templateFileContent);
 ```
 
 
@@ -66,7 +66,13 @@ public string Email { get; set; }
 
 **PersonEmailTemplate.cshtml**
 ```html
- <p>Hallo @Model.FirstName. This is your Email: @Model.Email</p>
+@inherits TemplateEngineVisualStudioCodeExample.Person
+
+<p>Hallo @Model.FirstName. This is are your Emails:</p>
+@foreach (var email in @Model.Emails)
+{
+    <p>email</p>
+}
 ```
 
 ---
