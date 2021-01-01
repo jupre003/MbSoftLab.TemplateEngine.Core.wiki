@@ -12,4 +12,16 @@ The 'TemplateDataModel<T>' acts as a baseclass of TemplateDataModels for RazorTe
         public new T Model { get; set; }
     }
 ```
+---
 
+## Example implementation of a Model 
+```csharp
+    public class Person : TemplateDataModel<Person>
+    {
+        public string FirstName { get; set; }
+        public string LastName { get; set; }
+        public List<string> Tags { get; set; }
+        public Address Address { get; set; }
+        public List<Order> Orders { get; set; }
+    }
+```
