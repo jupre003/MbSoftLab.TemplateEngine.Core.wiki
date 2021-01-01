@@ -1,6 +1,25 @@
-##
+## Methods 
+|Methodname                                                            |Description                                                     |
+|------------------------------------------------------------------------|-----------------------------------------------------------------|
+|`string CreateStringFromTemplate([string template])`                |*Creates a String from Datamodell and Template*   |
+|`string CreateStringFromJson(templateEngine, string jsonData)`                          |*Loads the Templatedata from JSON*.  |
+|`void LoadTemplateFromFile(string filename)`                          |*Loads a Stringtemplate from file*.                  |
+---
 
-## Available implementations
+## Propertys 
+
+|Propertyname                            |Datatype          |Description                                                           |
+|----------------------------------------|------------------|-------------------------------------------------------------------------|
+|`OpeningDelimiter`                    |String            |Set the beginning delimiter for propertyreplacement                     |
+|`CloseingDelimiter`                   |String            |Set the ending delimiter for propertyreplacement                       |
+|`TemplateDataModel`                      |Generic / object  |Modell with Properys for Dataholding                                     |
+|`TemplateString`                      |string            |Templatestring                                                     |
+|`NullStringValue`                     |string            |String for NULL-Values                                              |
+|`CultureInfo`                     |CultureInfo           |Culture for Double and DateTime values                                   |
+
+---
+
+## Implementations
 
 ### TemplateEngine 
 High performance for simple replacements. See [TemplateEngine](TemplateEngine) for more details
@@ -29,27 +48,5 @@ High flexibility with RazorLanguage support. See [RazorTemplateEngine](RazorTemp
 |`RazorTemplateEngine<T>()`                                               |Constructor         |
 |`RazorTemplateEngine<T>(IRazorEngine razorEngine)`                                               |Constructor         |
 ---
-
-## Methods 
-|Methodname                                                            |Description                                                     |
-|------------------------------------------------------------------------|-----------------------------------------------------------------|
-|`string CreateStringFromTemplate([string template])`                |*Creates a String from Datamodell and Template*   |
-|`string CreateStringFromJson(templateEngine, string jsonData)`                          |*Loads the Templatedata from JSON*.  |
-|`void LoadTemplateFromFile(string filename)`                          |*Loads a Stringtemplate from file*.                  |
----
-
-## Propertys 
-
-|Propertyname                            |Datatype          |Description                                                           |
-|----------------------------------------|------------------|-------------------------------------------------------------------------|
-|`OpeningDelimiter`                    |String            |Set the beginning delimiter for propertyreplacement                     |
-|`CloseingDelimiter`                   |String            |Set the ending delimiter for propertyreplacement                       |
-|`TemplateDataModel`                      |Generic / object  |Modell with Properys for Dataholding                                     |
-|`TemplateString`                      |string            |Templatestring                                                     |
-|`NullStringValue`                     |string            |String for NULL-Values                                              |
-|`CultureInfo`                     |CultureInfo           |Culture for Double and DateTime values                                   |
-
----
-
 
  
