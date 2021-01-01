@@ -37,7 +37,7 @@ Console.Write(outputString); // Output: <MyTag>Jo, Doe</MyTag>
 ## 'RazorTemplateEngine' Example
 Programm.cs
 ```csharp
-             Person person = new Person
+             Person person = new Person: TemplateDataModel<Person>
              {
                  FirstName = "Jo",
                  LastName="Doe"
