@@ -1,7 +1,9 @@
 ## Methods 
 |Methodname                                                            |Description                                                     |
 |------------------------------------------------------------------------|-----------------------------------------------------------------|
-|`string CreateStringFromTemplate([string template])`                |*Creates a String from Datamodell and Template*   |
+|`string CreateStringFromTemplate([string template])`                |*Creates a String from Template*   |
+|`string CreateStringFromTemplate(T templateDataModel)`                |*Creates a String from Datamodell*   |
+|`string CreateStringFromTemplate(T templateDataModel, string template)`                |*Creates a String from Datamodell and Template*   |
 |`string CreateStringFromJson(string jsonData)`                          |*Loads the Templatedata from JSON*.  |
 |`void LoadTemplateFromFile(string filename)`                          |*Loads a Stringtemplate from file*.                  |
 ---
