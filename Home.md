@@ -71,7 +71,7 @@ namespace TemplateEngineVisualStudioCodeExample
 ```html
 @inherits TemplateEngineVisualStudioCodeExample.Person
 
-<p>Hallo @Model.FirstName. This is are your Emails:</p>
+<p>Hallo @Model.FirstName. This are your Emails:</p>
 @foreach (var email in @Model.Emails)
 {
     <p>email</p>
