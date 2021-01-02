@@ -2,7 +2,7 @@
 |Methodname                                                            |Description                                                     |
 |------------------------------------------------------------------------|-----------------------------------------------------------------|
 |`string CreateStringFromTemplate([string template])`                |*Creates a String from Datamodell and Template*   |
-|`string CreateStringFromJson(templateEngine, string jsonData)`                          |*Loads the Templatedata from JSON*.  |
+|`string CreateStringFromJson(string jsonData)`                          |*Loads the Templatedata from JSON*.  |
 |`void LoadTemplateFromFile(string filename)`                          |*Loads a Stringtemplate from file*.                  |
 ---
 
