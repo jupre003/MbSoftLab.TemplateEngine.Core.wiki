@@ -56,10 +56,16 @@ Console.Write(outputString); // Output: <MyTag>Jo, Doe</MyTag>
 
 **Person.cs**
 ```csharp
-public class Person : TemplateDataModel<Person>
+namespace TemplateEngineVisualStudioCodeExample
 {
-public string FirstName { get; set; }
-public string Email { get; set; }
+    public class Person: TemplateDataModel<Person>
+    {
+        public string FirstName { get; set; }
+        public string LastName { get; set; }
+        public DateTime Today { get; set; } = DateTime.Now;
+        public List<string> Emails { get; set; }
+        public bool HasEmails()=>Emails!=null && Emails.Count>0;
+    }
 }
 ```
 
