@@ -40,10 +40,21 @@ _**PersonEmailTemplate.cshtml**_
 ```html
 @inherits TemplateEngineVisualStudioCodeExample.Person
 
-<p>Hallo @Model.FirstName. This is are your Emails:</p>
-@foreach (var email in @Model.Emails)
+<p>Hallo @Model.FirstName.</p>
+
+@if(Model.HasEmails())
 {
-    <p>email</p>
+    <p>You have @Model.Emails.Count Emails:</p>
+    <ul>
+        @foreach (var email in Model.Emails)
+        {
+            <li>@email</li>
+        }
+    </ul>
+}
+else
+{
+    <p>You have no Emails</p>
 }
 ```
 
